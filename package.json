@@ -31,10 +31,10 @@
     "ansi-256-colors": "^1.1.0",
     "git-user-name": "^2.0.0",
     "glob": "^8.0.3",
-    "gluegun": "^5.1.2",
+    "gluegun": "^5.2.2",
     "inquirer": "^8.2.4",
     "lodash": "^4.17.21",
-    "openai": "^3.0.0",
+    "openai": "^6.47.0",
     "update-notifier": "^5.1.0"
   },
   "devDependencies": {
